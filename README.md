@@ -1,14 +1,6 @@
 
 # E-BRIDGE
 
-## Sistema de interoperabilidade para gestão energética
-
-![ESP32](https://img.shields.io/badge/Hardware-ESP32-blue)
-![Modbus](https://img.shields.io/badge/Protocol-Modbus%20RTU-orange)
-![RS485](https://img.shields.io/badge/Communication-RS485-green)
-![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
-![Version](https://img.shields.io/badge/Version-MAIN%20v34-blue)
-
 ## 1. Descrição do projeto
 
 O E-BRIDGE é um sistema embebido desenvolvido no âmbito
